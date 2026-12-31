@@ -1,0 +1,8 @@
+version: "2"
+
+linters:
+  exclusions:
+    # Keep v1.64.8's default errcheck rule (EXC0001) for print and cleanup calls.
+    # v2 makes this preset opt-in. Other error returns remain checked.
+    presets:
+      - std-error-handling
