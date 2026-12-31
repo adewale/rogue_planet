@@ -127,7 +127,7 @@ lint:
 		echo "✓ Linting complete"; \
 	else \
 		echo "⚠  golangci-lint not installed. Install with:"; \
-		echo "  go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest"; \
+		echo "  go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@v2.16.0"; \
 	fi
 
 ## dev: check: Run all quality checks (fmt, vet, test, race)
